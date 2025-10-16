@@ -1,0 +1,13 @@
+apples_3pt = int(input())
+apples_2pt = int(input())
+apples_1pt = int(input())
+bananas_3pt = int(input())
+bananas_2pt = int(input())
+bananas_1pt = int(input())
+
+if apples_3pt *3 + apples_2pt * 2 +  apples_1pt * 1 > bananas_3pt * 3 + bananas_2pt * 2 + bananas_1pt* 1:
+    print("A")
+elif bananas_3pt * 3+ bananas_2pt *2 + bananas_1pt *1 > apples_3pt * 3 +apples_2pt * 2 +apples_1pt * 1:
+    print("B")
+else:
+    print("T")
